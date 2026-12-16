@@ -57,7 +57,7 @@ Built as an Emergent Labs *Builders Contest* V1.0 submission.
 | **Sarvam AI (bulbul:v2)** | Indic + English TTS (7 premium voices) | User API key |
 | **edge-tts** | 36 free Hindi / English / Baby voices | None (free) |
 | **Pixabay** | Stock videos / images / music | User API key |
-| **MagicHour** | Lipsync / Face-swap / Head-swap / Body-swap / Image-to-Video / Video-to-Video | User API key |
+| [**Magic Hour**](https://magichour.ai/api) | Lipsync / Face-swap / Head-swap / Body-swap / Image-to-Video / Video-to-Video | User API key ([API Keys](https://magichour.ai/developer?tab=api-keys)) |
 | **Razorpay** | Subscription payments | User API key |
 
 ---
@@ -104,6 +104,8 @@ MAGIC_HOUR_API_KEY=your_mh_key
 RAZORPAY_KEY_ID=rzp_test_...
 RAZORPAY_KEY_SECRET=...
 ```
+
+Create `MAGIC_HOUR_API_KEY` in [Magic Hour API Keys](https://magichour.ai/developer?tab=api-keys) (see the [Magic Hour API](https://magichour.ai/api) for supported media generation endpoints). Keep `MAGIC_HOUR_API_KEY` server-side in `backend/.env` and out of `EXPO_PUBLIC_` variables.
 
 **`frontend/.env`**
 ```env
@@ -574,7 +576,7 @@ MIT — use it, fork it, ship it. A shout-out is appreciated but not required �
 - **Sarvam AI** — for world-class Indic TTS
 - **Pixabay** — for the stock footage library
 - **OpenAI / Google Gemini** — for the underlying models
-- **MagicHour** — for the lipsync / face-swap / image-to-video infrastructure
+- [**Magic Hour**](https://magichour.ai/api) — for the lipsync / face-swap / image-to-video infrastructure
 - **Expo** — for making cross-platform mobile actually pleasant
 
 ---
